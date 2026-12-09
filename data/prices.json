@@ -1,7 +1,7 @@
 {
   "city": "Тячів",
   "region": "Закарпатська область",
-  "updatedAt": "2026-12-09T11:54:26.116138+00:00",
+  "updatedAt": "2026-12-09T14:00:02.822305+00:00",
   "source": "Пальне UA",
   "sourceUrl": "https://20.com.ua/",
   "sourceStatus": "connected",
@@ -10,8 +10,8 @@
     "A95_PLUS": 86.9,
     "A95": 83.9,
     "A92": 77.9,
-    "DIESEL": 97.9,
-    "LPG": 60.9
+    "DIESEL": 96.9,
+    "LPG": 59.9
   },
   "networkPrices": {
     "ukrnafta": {
@@ -19,19 +19,19 @@
       "A95": 79.9,
       "A92": 77.9,
       "DIESEL": 92.9,
-      "LPG": 59.9
+      "LPG": 58.9
     },
     "wog": {
       "A95_PLUS": 86.9,
       "A95": 83.9,
       "DIESEL": 97.9,
-      "LPG": 61.9
+      "LPG": 60.9
     },
     "okko": {
       "A95_PLUS": 86.9,
       "A95": 83.9,
-      "DIESEL": 97.9,
-      "LPG": 60.9
+      "DIESEL": 96.9,
+      "LPG": 59.9
     },
     "upg": {
       "A95_PLUS": 82.9,
