@@ -1,48 +1,48 @@
 {
   "city": "Тячів",
   "region": "Закарпатська область",
-  "updatedAt": "2026-12-17T13:15:01.888229+00:00",
+  "updatedAt": "2026-12-17T18:30:05.329531+00:00",
   "source": "Пальне UA",
   "sourceUrl": "https://20.com.ua/",
   "sourceStatus": "connected",
   "priceScope": "regional_average",
   "regionalPrices": {
-    "A95_PLUS": 84.9,
-    "A95": 81.9,
+    "A95_PLUS": 83.9,
+    "A95": 80.9,
     "A92": 74.9,
-    "DIESEL": 94.9,
-    "LPG": 59.9
+    "DIESEL": 93.9,
+    "LPG": 58.9
   },
   "networkPrices": {
     "ukrnafta": {
-      "A95_PLUS": 79.9,
+      "A95_PLUS": 76.9,
       "A95": 76.9,
       "A92": 74.9,
       "DIESEL": 89.9,
-      "LPG": 57.9
+      "LPG": 57.4
     },
     "wog": {
-      "A95_PLUS": 84.9,
-      "A95": 81.9,
-      "DIESEL": 94.9,
-      "LPG": 59.9
+      "A95_PLUS": 83.9,
+      "A95": 80.9,
+      "DIESEL": 93.9,
+      "LPG": 58.9
     },
     "okko": {
-      "A95_PLUS": 84.9,
-      "A95": 81.9,
-      "DIESEL": 94.9,
-      "LPG": 59.9
+      "A95_PLUS": 83.9,
+      "A95": 80.9,
+      "DIESEL": 93.9,
+      "LPG": 58.9
     },
     "upg": {
-      "A95_PLUS": 79.9,
-      "A95": 77.9,
-      "DIESEL": 90.9,
-      "LPG": 57.9
+      "A95_PLUS": 78.9,
+      "A95": 76.9,
+      "DIESEL": 89.9,
+      "LPG": 56.9
     },
     "brsm": {
       "A95": 74.99,
       "DIESEL": 86.99,
-      "LPG": 55.99
+      "LPG": 55.49
     }
   },
   "stations": [
